@@ -103,7 +103,7 @@ A **6-module marine acoustic intelligence & vessel compliance** platform.
 | :--- | :--- |
 | **CRIMEATHON ’26 — Defence Track** | **1st Prize · FreightShield** |
 | Emerging Quantum Technologies Poster Presentation | **1nd Prize** |
-| PALS Tinkathon | **2nd Prize** |
+| PALS Tinkathon | **2nd Prize** | 
 | Code Your Story — DRESTEIN ’26 | **3rd Prize** |
 | Dexathon ’26 | **Top 9 Finalist** |
 
