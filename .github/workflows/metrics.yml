@@ -1,0 +1,60 @@
+name: Metrics
+
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - '.github/workflows/metrics.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Check optional metrics secret without exposing its value
+        id: configuration
+        shell: bash
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          if [ -n "$METRICS_TOKEN" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Metrics skipped. Add the METRICS_TOKEN Actions secret; see docs/ARCHITECTURE.md."
+          fi
+      - name: Generate GitHub metrics as a local SVG
+        if: steps.configuration.outputs.enabled == 'true'
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # latest resolved to a fixed revision
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: adithyanm1982-gif
+          filename: dist/github-metrics.svg
+          output_action: none
+          base: header, activity, community, repositories
+          config_timezone: Asia/Kolkata
+          config_display: large
+          plugin_languages: yes
+          plugin_languages_limit: 8
+      - name: Publish metrics to its own branch
+        if: steps.configuration.outputs.enabled == 'true'
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4; fixed revision
+        with:
+          target_branch: metrics-output
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
