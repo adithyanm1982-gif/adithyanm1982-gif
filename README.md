@@ -1,154 +1,143 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banners/profile-hero.svg" width="100%" alt="Adithya NM — software developer building full-stack, Android, agentic AI, and systems projects" />
+</p>
 
-<img src="assets/banners/cyber-ai-mainframe-hero.svg" width="100%" alt="Adithya N M — full-stack systems, agentic AI and applied cryptography; CRIMEATHON ’26 Defence Track first-prize winner" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=adithyanm1982-gif&label=PROFILE%20VIEWS&color=2563EB&style=flat-square" alt="Profile views" />
+</p>
 
-# Adithya N M · Neural OS
+<p align="center">
+  <sub>Chennai, Tamil Nadu, India &nbsp;•&nbsp; B.E. Computer Science & Engineering, Saveetha Engineering College (2026–2029)</sub>
+</p>
 
-**Systems that think. Security that holds. Agents that coordinate.**
+<p align="center">
+  <img src="assets/banners/profile-divider.svg" width="100%" alt="" />
+</p>
 
-<a href="https://github.com/adithyanm1982-gif"><img src="https://img.shields.io/badge/GITHUB-adithyanm1982--gif-00f5d4?style=for-the-badge&amp;logo=github&amp;logoColor=00f5d4&amp;labelColor=070b14" alt="GitHub: adithyanm1982-gif" /></a>
-<img src="https://img.shields.io/badge/FOCUS-AGENTIC_AI-ff007f?style=for-the-badge&amp;labelColor=070b14" alt="Focus: agentic AI" />
-<img src="https://img.shields.io/badge/CORE-APPLIED_CRYPTOGRAPHY-ffd60a?style=for-the-badge&amp;labelColor=070b14" alt="Core: applied cryptography" />
+---
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3200&amp;pause=1400&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=50&amp;lines=Full-Stack+Systems+Engineering;Agentic+AI+%26+Multi-Agent+Swarms;Offensive+Cybersecurity+%26+OSINT;Applied+Cryptography;Android+%26+On-Device+Small+Language+Models" alt="Full-stack systems engineering; agentic AI; cybersecurity and OSINT; applied cryptography; Android and on-device SLMs" />
+### About Me
 
-[Operator profile](#01--operator-profile) · [Flagship systems](#02--flagship-systems) · [Technology matrix](#03--technology-matrix) · [Honors](#04--honors--milestones) · [Live telemetry](#05--live-telemetry)
+I am a **Software Developer** focused primarily on **Full Stack Development**, with hands-on breadth across **Android app engineering, browser extensions, Agentic AI workflows, systems programming, and cybersecurity tooling**. I enjoy owning the full engineering lifecycle—from low-level performance and clean architecture to minimalist, responsive interfaces.
 
-</div>
+- **Roles & Leadership:** Joint Secretary @ **Tech Society** & Admin @ **Saveetha Speakers Forum (SSF)**, Saveetha Engineering College
+- **Campus Outreach:** Campus Ambassador for **Techfest, IIT Bombay** & active member of the **NDLI Club**
+- **Focus:** Building scalable web platforms, native & cross-platform mobile apps, multi-agent AI pipelines, and developer tooling
+- **Open to:** Technical collaborations, open-source contributions, and engineering discussions
 
-<img src="assets/animations/neon-circuit-divider.svg" width="100%" alt="Neon motherboard circuit divider" />
+---
 
-## 01 · Operator profile
+### Top 10 Core Skills
 
-> **B.E. Computer Science & Engineering** · Saveetha Engineering College, Chennai, India · **2026–2029**  
-> **Joint Secretary @ Tech Society** · **Admin @ Saveetha Speakers Forum (SSF)**
+| # | Skill | Domain |
+|:-:|:---|:---|
+| 1 | **Full Stack Web Development** | React, Next.js, Node.js, FastAPI, REST APIs |
+| 2 | **Agentic AI & Multi-Agent Orchestration** | CrewAI, LangGraph, Zia Agents, Prompt Engineering |
+| 3 | **Data Structures & Algorithms (DSA)** | Problem Solving, Optimization, C / Python / Java |
+| 4 | **Android & Cross-Platform Development** | Kotlin, Flutter, Android Studio |
+| 5 | **Systems Programming & Concurrency** | C, C++, Rust, Go, Java 21, Linux IPC |
+| 6 | **Database Architecture & Caching** | PostgreSQL, MongoDB, Redis, MySQL, Supabase |
+| 7 | **Cybersecurity & Cryptography** | Network Security, SIEM, Auth/Encryption Tooling, Kali/Parrot OS |
+| 8 | **Cloud & Serverless Infrastructure** | AWS, Zoho Catalyst, Docker, Vercel, Render |
+| 9 | **Browser Extension Engineering** | Chromium APIs, TypeScript, JavaScript |
+| 10 | **UI/UX & Interactive Frontend** | Tailwind CSS, Three.js, Minimalist Design Systems |
 
-I work across **full-stack systems engineering**, **agentic AI & multi-agent swarms**, **offensive cybersecurity & OSINT**, **applied cryptography**, and **Android / on-device small language models**.
+---
 
-My interests connect **autonomous AI agent swarms**, **low-level cryptography**, **2D/3D real-time simulations**, **CTF security labs**, **chess strategy**, and **high-contrast cyber-systems UI**.
+### Tech Stack & Developer Ecosystem
 
-| System layer | Engineering interests |
-| :--- | :--- |
-| Intelligence | Autonomous agents, multi-agent coordination, offline-first inference |
-| Trust | Authenticated encryption, reconnaissance, authorized security testing |
-| Simulation | Disaster-response swarms, railway planning, real-time 2D/3D systems |
-| Interface | High-contrast cyber-systems dashboards and full-stack applications |
+#### Languages
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java 21](https://img.shields.io/badge/Java%2021-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## 02 · Flagship systems
+#### Frontend, Mobile & Extensions
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Chromium](https://img.shields.io/badge/Chromium%20Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
 
-<div align="center">
-<img src="assets/badges/crimeathon-champion-badge.svg" width="700" alt="FreightShield: first prize in CRIMEATHON ’26, Defence Track" />
-</div>
+#### Backend, APIs & AI / ML
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=postman&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF4F00?style=for-the-badge&logo=ai&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Zia Agents](https://img.shields.io/badge/Zia%20Agents-E42527?style=for-the-badge&logo=zoho&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=python&logoColor=white)
+![OR-Tools](https://img.shields.io/badge/OR--Tools%20CP--SAT-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
-### FreightShield · Defence & logistics intelligence
+#### Databases & Storage
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-**1st Prize Winner — CRIMEATHON ’26 Defence Track.** Enterprise defense and logistics security platform powered by **5 autonomous AI agents** and **custom hybrid encryption**.
+#### Cloud, DevOps & Build Platforms
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Zoho Catalyst](https://img.shields.io/badge/Zoho%20Catalyst-E42527?style=for-the-badge&logo=zoho&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-<img src="assets/animations/neural-agent-swarm.svg" width="100%" alt="Illustrative FreightShield five-agent swarm with encrypted packet flow" />
+#### Operating Systems & Security
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Parrot OS](https://img.shields.io/badge/Parrot%20OS-15E0ED?style=for-the-badge&logo=parrotsecurity&logoColor=black)
+![Windows 11](https://img.shields.io/badge/Windows%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh%20SIEM-00A9E0?style=for-the-badge&logo=wazuh&logoColor=white)
 
-*The five numbered agents and topology in this animation are illustrative; they do not assert undisclosed production roles or implementation details.*
+---
 
-### BAT · Authenticated File & Data Encryption Toolkit
+### Interests & Beyond Code
 
-An **offline Python CLI & cryptographic engine** implementing **Argon2id**, **ChaCha20-Poly1305**, **HKDF-SHA256**, and **BLAKE2b-256**.
+- **Technology & Engineering:** Full-stack architecture, Agentic AI automation, cybersecurity engineering, competitive coding, and minimalist UI/UX design
+- **Communication & Leadership:** Public speaking, event hosting/compering, technical debates, and community building
+- **Strategy & Sports:** Chess, volleyball, and daily fitness/conditioning
+- **Broader Interests:** Economics, finance, business strategy, history, drawing, and reading (philosophy & psychology)
 
-`ARGON2ID` → `CHACHA20-POLY1305` · `HKDF-SHA256` · `BLAKE2B-256`
+---
 
-*Capability map, not an encryption protocol or specification.*
+### GitHub Analytics
 
-### BAT Recon · Reconnaissance intelligence
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=adithyanm1982-gif&show_icons=true&theme=github_dark&hide_border=true" alt="Adithya NM GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithyanm1982-gif&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" height="165" />
+</p>
 
-Full-stack **reconnaissance & OSINT scan-diffing** web application with **automated change detection**. Security work is intended for authorized environments.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=adithyanm1982-gif&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
 
-<img src="assets/animations/cyber-terminal-hud.svg" width="100%" alt="Illustrative Linux security terminal showing BAT encryption capabilities and BAT Recon scan-diffing" />
+---
 
-### RESQNET · Adaptive disaster-response coordination
+### Connect With Me
 
-Multi-drone coordination and simulation platform supporting **centralized**, **hybrid ("Queen Bee")**, and **decentralized mesh** topologies.
-
-### CorridorMind AI (RailSync) · Railway simulation
-
-**2D railway traffic control** and **maintenance block planning** simulation engine.
-
-### SwasthLink · Offline-first rural healthcare AI
-
-Multimodal, offline-first **rural healthcare triage AI**, using **MobileNetV3-Small CNN**.
-
-### OceanGuard · Marine intelligence
-
-A **6-module marine acoustic intelligence & vessel compliance** platform.
-
-**Explore published work:** [GitHub repositories](https://github.com/adithyanm1982-gif?tab=repositories). Exact project repository links can be added as they are confirmed; no guessed repository slugs are used here.
-
-<img src="assets/animations/neon-circuit-divider.svg" width="100%" alt="Neon motherboard circuit divider" />
-
-## 03 · Technology matrix
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,c,java,ts,js,bash,react,nextjs,vite,tailwind,threejs,nodejs,fastapi,postgres,supabase,mongodb,mysql,redis,docker,git,githubactions,vercel,linux&amp;perline=12&amp;theme=dark" alt="Selected technology icons; complete skills listed in the table below" />
-</div>
-
-| Engineering domain | Languages, platforms & tools |
-| :--- | :--- |
-| **Languages** | Python · C · Java · TypeScript · JavaScript · SQL · Bash |
-| **Frontend & 3D graphics** | React · Next.js · Vite · Tailwind CSS · Three.js / React Three Fiber |
-| **Backend & databases** | FastAPI · Node.js · PostgreSQL · Supabase · MongoDB · MySQL · Redis |
-| **Cybersecurity & cryptography** | Kali Linux · Ubuntu · Web Vulnerability Testing · OSINT · Reconnaissance · Argon2id · ChaCha20-Poly1305 · HKDF-SHA256 · BLAKE2b-256 |
-| **AI, SLMs & automation** | Multi-Agent Systems · Autonomous AI Agents · Google AI Studio (Gemini Flash APIs) · On-Device SLMs: Qwen2.5 3B, Phi-3.5 Mini, Gemma 2 2B · MobileNetV3-Small CNN |
-| **DevOps & tools** | Docker · Git · GitHub Actions · Vercel · Render · Railway |
-
-## 04 · Honors & milestones
-
-| Achievement | Result |
-| :--- | :--- |
-| **CRIMEATHON ’26 — Defence Track** | **1st Prize · FreightShield** |
-| Emerging Quantum Technologies Poster Presentation | **2nd Prize** |
-| PALS Tinkathon | **2nd Prize** |
-| Code Your Story — DRESTEIN ’26 | **3rd Prize** |
-| Dexathon ’26 | **Top 9 Finalist** |
-
-<img src="assets/animations/neon-circuit-divider.svg" width="100%" alt="Neon motherboard circuit divider" />
-
-## 05 · Live telemetry
-
-*Live cards below are provided by external services. Their uptime, rate limits and displayed counts are independent of this repository. No statistics are hard-coded or fabricated.*
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=adithyanm1982-gif&amp;show_icons=true&amp;hide_border=true&amp;bg_color=070b14&amp;title_color=00f5d4&amp;icon_color=ff007f&amp;text_color=e6edf3&amp;ring_color=ffd60a" width="48%" alt="Live GitHub statistics for adithyanm1982-gif; open the GitHub profile if this service is unavailable" />
-<img src="https://streak-stats.demolab.com?user=adithyanm1982-gif&amp;hide_border=true&amp;background=070B14&amp;ring=FF007F&amp;fire=FFD60A&amp;currStreakLabel=00F5D4&amp;sideLabels=E6EDF3&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;dates=9AAEC7" width="48%" alt="Live GitHub contribution streak statistics; counts come from the external streak service" />
-
-</div>
-
-### Contribution grid · automated every 12 hours
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adithyanm1982-gif/adithyanm1982-gif/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adithyanm1982-gif/adithyanm1982-gif/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/adithyanm1982-gif/adithyanm1982-gif/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Automated light/dark contribution snake — available after the first successful Snake workflow run" />
-</picture>
-
-### Extended metrics · automated daily
-
-<img src="https://raw.githubusercontent.com/adithyanm1982-gif/adithyanm1982-gif/metrics-output/github-metrics.svg" width="100%" alt="Daily generated GitHub metrics — available after METRICS_TOKEN setup and the first successful Metrics workflow run" />
-
-*The `output` and `metrics-output` branches are generated separately to prevent publishing conflicts. These images become available only after their workflows run.*
-
-<details>
-<summary><strong>Repository system manual · installation, automation & customization</strong></summary>
-
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the exact folder map, deployment checklist, permissions, optional metrics token, animation design, failure recovery and visual customization.
-
-**Quick activation:** copy this repository’s contents into the public `adithyanm1982-gif/adithyanm1982-gif` repository, allow GitHub Actions, and run **Snake** manually. For **Metrics**, add `METRICS_TOKEN` as an Actions secret and then run it manually. No secret is needed for the custom SVGs or snake.
-
-All custom graphics are local SVGs with native SMIL: no JavaScript, remote fonts, CSS dependencies or image-generation services.
-
-</details>
-
-<div align="center">
-
-[Explore my GitHub](https://github.com/adithyanm1982-gif) · [Browse my repositories](https://github.com/adithyanm1982-gif?tab=repositories)
-
-<img src="assets/banners/quantum-footer-wave.svg" width="100%" alt="End of transmission — building systems that think, defend, and coordinate" />
-
-</div>
+<p align="center">
+  <a href="https://github.com/adithyanm1982-gif" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://adithyanm.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+</p>

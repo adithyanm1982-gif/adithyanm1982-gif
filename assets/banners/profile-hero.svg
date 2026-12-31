@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Adithya NM — Software Developer</title>
+  <desc id="description">A minimal dark navy profile banner with a subtle animated blue orbit and grid.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111c30"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#cbd5e1" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="20" fill="url(#background)" stroke="#26364d" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="19" fill="url(#grid)"/>
+  <circle cx="970" cy="158" r="205" fill="url(#glow)"/>
+  <rect x="72" y="74" width="4" height="172" rx="2" fill="url(#accent)"/>
+  <text x="104" y="142" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="2">ADITHYA NM</text>
+  <text x="106" y="184" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2">SOFTWARE DEVELOPER</text>
+  <text x="106" y="218" fill="#a8b6ca" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing=".5">Full Stack  ·  Android  ·  Agentic AI  ·  Systems</text>
+  <g transform="translate(960 160)" fill="none">
+    <circle r="82" stroke="#93c5fd" stroke-opacity=".18" stroke-width="1"/>
+    <circle r="57" stroke="#93c5fd" stroke-opacity=".25" stroke-width="1"/>
+    <ellipse rx="82" ry="31" stroke="#60a5fa" stroke-opacity=".62" stroke-width="1.5" transform="rotate(-32)">
+      <animateTransform attributeName="transform" type="rotate" from="-32" to="328" dur="36s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle cx="67" cy="-37" r="4" fill="#7dd3fc" stroke="none">
+      <animate attributeName="opacity" values=".65;1;.65" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-42" cy="39" r="3" fill="#60a5fa" stroke="none"/>
+    <path d="M-112 0H-84M84 0H112M0-112V-84M0 84V112" stroke="#60a5fa" stroke-opacity=".28" stroke-width="1"/>
+  </g>
+  <path d="M76 286H1124" stroke="#334155" stroke-width="1"/>
+  <path d="M76 286H238" stroke="url(#accent)" stroke-width="2" stroke-linecap="round">
+    <animate attributeName="stroke-dasharray" values="0 1048;180 868;0 1048" dur="9s" repeatCount="indefinite"/>
+  </path>
+</svg>
