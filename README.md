@@ -13,7 +13,7 @@
 I am a **Software Developer** focused primarily on **Full Stack Development**, with hands-on breadth across **Android app engineering, browser extensions, Agentic AI workflows, systems programming, and cybersecurity tooling**. I enjoy owning the full engineering lifecycle—from low-level performance and clean architecture to minimalist, responsive interfaces.
 
 - **Roles & Leadership:** Joint Secretary @ **Tech Society** & Admin @ **Saveetha Speakers Forum (SSF)**, Saveetha Engineering College
-- **Campus Outreach:** Campus Ambassador for **Techfest, IIT Bombay** & active member of the **NDLI Club**
+- **Campus Outreach:** An active member of the **NDLI Club**
 - **Focus:** Building scalable web platforms, native & cross-platform mobile apps, multi-agent AI pipelines, and developer tooling
 - **Open to:** Technical collaborations, open-source contributions, and engineering discussions
 
