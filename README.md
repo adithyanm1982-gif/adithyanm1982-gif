@@ -6,9 +6,7 @@
   <sub>Chennai, Tamil Nadu, India &nbsp;•&nbsp; B.E. Computer Science & Engineering, Saveetha Engineering College (2026–2029)</sub>
 </p>
 
-<p align="center">
-  <img src="assets/banners/profile-divider.svg" width="100%" alt="" />
-</p>
+---
 
 ### About Me
 
