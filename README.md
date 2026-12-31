@@ -131,13 +131,17 @@ I am a **Software Developer** focused primarily on **Full Stack Development**, w
 
 ---
 
-### Connect With Me
+### 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/adithyanm1982-gif" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://www.linkedin.com/in/adithya-n-m-a397a837a" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://adithyanm.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  <a href="mailto:adithyanmeducate@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://discord.com/users/YOUR_NUMERIC_USER_ID" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-adithyanm7-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </p>
+
