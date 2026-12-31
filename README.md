@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banners/profile-hero.svg" width="100%" alt="Adithya NM — software developer building full-stack, Android, agentic AI, and systems projects" />
+  <img width="100%" alt="Adithya NM — Software Developer" src="https://github.com/user-attachments/assets/f9beda80-8831-4f8a-b351-91bea7e90d0e" />
 </p>
 
 <p align="center">
@@ -8,10 +8,6 @@
 
 <p align="center">
   <sub>Chennai, Tamil Nadu, India &nbsp;•&nbsp; B.E. Computer Science & Engineering, Saveetha Engineering College (2026–2029)</sub>
-</p>
-
-<p align="center">
-  <img src="assets/banners/profile-divider.svg" width="100%" alt="" />
 </p>
 
 ---
