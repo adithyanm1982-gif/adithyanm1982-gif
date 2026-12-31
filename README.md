@@ -118,17 +118,16 @@ I am a **Software Developer** focused primarily on **Full Stack Development**, w
 
 ---
 
-### GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adithyanm1982-gif&show_icons=true&theme=github_dark&hide_border=true" alt="Adithya NM GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithyanm1982-gif&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" height="165" />
-</p>
+### 📊 GitHub Analytics
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=adithyanm1982-gif&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adithyanm1982-gif&theme=github_dark" alt="GitHub Stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adithyanm1982-gif&theme=github_dark" alt="Top Languages" height="165" />
+</p>
 ---
 
 ### 🌐 Connect With Me
